@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    The launch screen: the app name on a near-black background, centered.
+
+    To add a logo, put a PNG in Assets.xcassets/LaunchLogo.imageset/, then add an
+    <imageView image="LaunchLogo" …/> to the subviews below with centerX/centerY
+    constraints. Never reference an image that does not exist yet — the build
+    fails on a missing asset, and the launch screen is not previewable in SwiftUI.
+-->
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="tpl-vc-001">
+    <device id="retina6_12" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Launch Screen-->
+        <scene sceneID="tpl-scene-001">
+            <objects>
+                <viewController id="tpl-vc-001" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="tpl-view-001">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="iOS Template" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tpl-lbl-001">
+                                <rect key="frame" x="24" y="408" width="345" height="36"/>
+                                <fontDescription key="fontDescription" type="system" weight="bold" pointSize="30"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="tpl-safe-001"/>
+                        <color key="backgroundColor" red="0.058823529411764705" green="0.058823529411764705" blue="0.08235294117647059" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="tpl-lbl-001" firstAttribute="centerX" secondItem="tpl-view-001" secondAttribute="centerX" id="tpl-c-lblx"/>
+                            <constraint firstItem="tpl-lbl-001" firstAttribute="centerY" secondItem="tpl-view-001" secondAttribute="centerY" id="tpl-c-lbly"/>
+                            <constraint firstItem="tpl-lbl-001" firstAttribute="leading" secondItem="tpl-safe-001" secondAttribute="leading" constant="24" id="tpl-c-lbllead"/>
+                            <constraint firstItem="tpl-safe-001" firstAttribute="trailing" secondItem="tpl-lbl-001" secondAttribute="trailing" constant="24" id="tpl-c-lbltrail"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="tpl-fr-001" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="53" y="99"/>
+        </scene>
+    </scenes>
+</document>
