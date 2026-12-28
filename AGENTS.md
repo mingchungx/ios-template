@@ -14,7 +14,7 @@ Relative to root, there are five directories and a README that are important for
 
 3. `design`: This folder contains only markdown files. It highlights the UI/UX design guidelines and potentially other architectural information. Read `design/design.md` before adding UI — match its conventions rather than inventing new ones, and update it when you establish a new one.
 
-4. `skills`: Short markdown runbooks for repeatable chores (e.g. bumping the app version). Read the relevant one before doing that chore by hand.
+4. `skills`: Short markdown runbooks for repeatable chores (e.g. bumping the app version). Read the relevant one before doing that chore by hand. Agent skills, which carry standing guidance such as the SwiftUI code style, live in `.agents/skills/<name>/SKILL.md` and are symlinked into `.claude/skills/`. Read `.agents/skills/ios/SKILL.md` before writing Swift.
 
 5. `web`: The marketing site — a Next.js app exported as a static site (`pnpm build` emits `out/`). It is the App Store Support URL and hosts the Privacy Policy and Terms of Use, so **the legal pages must stay true to what the app actually does**: if a change ever gives the app a network call, an SDK, an account, or a new permission, update `web/src/app/privacy/page.tsx` and `ios-template/ios-template/Resources/PrivacyInfo.xcprivacy` in the same PR. Copy that appears more than once (name, email, App Store link, company) lives in `web/src/lib/site.ts`. Note `web/AGENTS.md` — Next.js 16 has breaking changes, so read the bundled docs in `node_modules/next/dist/docs/` before writing Next code.
 
